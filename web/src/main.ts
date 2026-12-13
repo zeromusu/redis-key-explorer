@@ -61,7 +61,7 @@ function render(rows: PrefixStat[]): void {
     .join("");
 
   app.innerHTML = `
-  <h1>Redis Key Explorer</h1>
+  <h1>Redis Key Explorer v2</h1>
   <button id="reload">Reload</button>
   <div class="chart-box"><canvas id ="memChart"></canvas></div>
   <table>
