@@ -4,4 +4,4 @@ resources:
   - ../../base
 images:
   - name: ghcr.io/zeromusu/redis-key-explorer
-    newTag: latest
+    newTag: sha-cdb7f39f26613bfbc2e4302299865ae3e764ad6b
