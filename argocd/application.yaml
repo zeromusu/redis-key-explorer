@@ -1,0 +1,18 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: key-explorer
+  namespace: argocd
+spec:
+  project: default
+  source:
+    repoURL: https://github.com/zeromusu/redis-key-explorer.git
+    targetRevision: main
+    path: deploy/overlays/minikube
+  destination:
+    name: minikube
+    namespace: key-explorer
+  syncPolicy:
+    automated:
+      prune: true
+      selfHeal: true
